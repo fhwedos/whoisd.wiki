@@ -39,5 +39,5 @@ go env
 ## Stažení WHOISD serveru
 ```
 cd /data/go
-go get github.com/fhwedos/whoisd/cmd
+go get -fix github.com/fhwedos/whoisd/cmd
 ```
