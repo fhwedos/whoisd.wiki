@@ -2,6 +2,9 @@
 apt update
 apt -y upgrade
 mkdir -p /data/go
+
+apt install make
+apt install gcc
 ```
 
 ## Instalace Docker
